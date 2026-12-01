@@ -15,7 +15,7 @@ This is a **DevContainer Features** repository. Every subdirectory of `src/` is 
 | `devcontainer-workspace-color` | Colors VS Code's title bar (optionally status/activity bar) with a deterministic color derived from the host workspace path. | none |
 | `global-gitignore` | Mounts the host's global gitignore and configures it as git's global excludes file. | `~/.gitignore` → `/home/vscode/.gitignore` |
 | `atuin` | Installs Atuin shell history with bash/zsh integration (up-arrow disabled, sync disabled — the host syncs). Never runs its own daemon; uses the host daemon through a socket in the mounted data dir (see `src/atuin/README.md`). | `~/.config/atuin` → `/home/vscode/.config/atuin`, `~/.local/share/atuin` → `/home/vscode/.local/share/atuin` |
-| `zsh-config` | Installs Oh My Zsh with the zsh-autosuggestions plugin and the Spaceship prompt theme. | none |
+| `zsh-config` | Installs Oh My Zsh with the zsh-autosuggestions plugin and the Spaceship prompt theme; adds the `claude-voice` alias (Voice-Bridge). | none |
 
 `claude-code` and `devcontainer-workspace-color` are not part of `mine`; they stay available as standalone features.
 
