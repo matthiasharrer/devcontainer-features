@@ -59,6 +59,15 @@ if [ -f "${ZSHRC}" ]; then
     fi
 fi
 
+# Aliases
+if ! grep -q 'alias claude-voice=' "${ZSHRC}" 2>/dev/null; then
+    cat >> "${ZSHRC}" <<'EOF'
+
+# Voice-Bridge
+alias claude-voice='claude --dangerously-load-development-channels server:voicebridge --remote-control'
+EOF
+fi
+
 # Fix ownership
 chown -R "${USERNAME}:${USERNAME}" "${OMZ_DIR}" "${ZSHRC}"
 
